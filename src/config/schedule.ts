@@ -573,6 +573,15 @@ export const EVENTS: Event[] = [
     time: "11:00am service",
   },
   {
+    date: "2027-04-24",
+    venue: "First Baptist Church Of Urbana",
+    address: "207 W. Broadway St.",
+    city: "Urbana",
+    state: "MO",
+    zip: "65767",
+    time: "6:00pm concert",
+  },
+  {
     date: "2027-04-25",
     venue: "Cross Timbers Baptist Church",
     address: "12854 US-65",
