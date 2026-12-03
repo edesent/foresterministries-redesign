@@ -474,15 +474,6 @@ export const EVENTS: Event[] = [
     note: "Meeting inside the First Presbyterian Church.",
   },
   {
-    date: "2027-01-25",
-    venue: "Foothills Assembly Of God",
-    address: "12831 E. 41st St.",
-    city: "Yuma",
-    state: "AZ",
-    zip: "85367",
-    time: "6:30pm concert",
-  },
-  {
     date: "2027-01-26",
     venue: "Arizona Community Church",
     address: "9325 S. Rural Rd.",
