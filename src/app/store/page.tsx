@@ -154,7 +154,7 @@ export default function Store() {
                         sizes="(max-width: 1024px) 100vw, 50vw"
                         className="object-cover"
                       />
-                      <span className="absolute top-4 left-4 rounded-full bg-brass px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-[#2a1f0b] shadow-lg">
+                      <span className="absolute top-1 left-4 rounded-full bg-brass px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-[#2a1f0b] shadow-lg">
                         {usb.badge}
                       </span>
                     </div>
