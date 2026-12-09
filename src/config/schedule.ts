@@ -483,6 +483,15 @@ export const EVENTS: Event[] = [
     time: "10:00am concert",
   },
   {
+    date: "2027-01-26",
+    venue: "Fairways 55+ Mobil Home Park",
+    address: "2054 North Thornton Rd.",
+    city: "Casa Grande",
+    state: "AZ",
+    zip: "85122",
+    time: "6:00pm concert",
+  },
+  {
     date: "2027-02-06",
     venue: "Immanuel Baptist Church",
     address: "1565 E. Forest Ave.",
