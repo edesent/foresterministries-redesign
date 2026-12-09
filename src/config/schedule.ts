@@ -484,7 +484,7 @@ export const EVENTS: Event[] = [
   },
   {
     date: "2027-01-26",
-    venue: "Fairways 55+ Mobil Home Park",
+    venue: "Fairways 55+ Mobile Home Park",
     address: "2054 North Thornton Rd.",
     city: "Casa Grande",
     state: "AZ",
