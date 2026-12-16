@@ -871,6 +871,15 @@ export const EVENTS: Event[] = [
     time: "6:00pm concert",
   },
   {
+    date: "2027-12-09",
+    venue: "Waterford Place",
+    address: "1725 Port Sheldon St.",
+    city: "Jenison",
+    state: "MI",
+    zip: "49428",
+    time: "6:30pm concert",
+  },
+  {
     date: "2027-12-10",
     venue: "Sheldon Meadows Assisted Living",
     address: "4482 Port Sheldon St.",
