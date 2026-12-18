@@ -519,6 +519,15 @@ export const EVENTS: Event[] = [
     time: "11:00am service",
   },
   {
+    date: "2027-02-08",
+    venue: "Wendy’s Gospel Sing",
+    address: "428 W. Main St.",
+    city: "Owosso",
+    state: "MI",
+    zip: "48867",
+    time: "7:00pm concert",
+  },
+  {
     date: "2027-02-21",
     venue: "Beacon Of Hope Church",
     address: "2109 W. Michigan Ave.",
