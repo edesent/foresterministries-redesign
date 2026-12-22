@@ -709,6 +709,15 @@ export const EVENTS: Event[] = [
     time: "6:00pm concert",
   },
   {
+    date: "2027-07-11",
+    venue: "Horton Bay Community Church",
+    address: "4961 Boyne City Rd.",
+    city: "Boyne City",
+    state: "MI",
+    zip: "49712",
+    time: "11:00am service",
+  },
+  {
     date: "2027-08-07",
     venue: "Church Of Daniel's Band Campground",
     address: "3362 Croll Rd.",
